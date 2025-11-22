@@ -1,0 +1,21 @@
+{
+  "name": "ai-virtual-try-on",
+  "version": "1.0.0",
+  "description": "AI Virtual Try-On Application using Google GenAI",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@google/genai": "latest",
+    "mime": "^4.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
+
